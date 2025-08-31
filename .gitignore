@@ -31,10 +31,36 @@
 *.out
 *.app
 
-.config_SIM_DEBUG_x64
-App/Enclave_u.c
-App/Enclave_u.h
-Enclave/Enclave_t.c
-Enclave/Enclave_t.h
-app
+# SGX Generated files (Edger8r output)
+*_u.c
+*_u.h
+*_t.c
+*_t.h
+
+# Build directories
+[Bb]uild/
+[Bb]uild-*/
+[Oo]ut/
+cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+*.cmake
+
+# Makefile
+Makefile
+
+# IDE specific files (optional)
+.vscode/
+.idea/
+*.swp
+*.user
+
 Settings.toml
